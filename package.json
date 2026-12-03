@@ -1,0 +1,24 @@
+{
+  "name": "meta-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "js.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liban770/Meta-Frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/liban770/Meta-Frontend/issues"
+  },
+  "homepage": "https://github.com/liban770/Meta-Frontend#readme",
+  "dependencies": {
+    "date": "^2.0.6",
+    "jest": "^30.5.2"
+  }
+}
